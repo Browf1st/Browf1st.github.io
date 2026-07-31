@@ -1,9 +1,7 @@
 # GymPal app-ads.txt
-# Replace the publisher ID below with the real one from AdMob (Settings ->
-# Account information -> Publisher ID) before this is worth anything. The
-# placeholder authorises nobody and is only here to show the required shape.
+# Publisher ID matches the AdMob account the app ships with (ca-app-pub-9103029996873611).
 #
 # This file must answer at browf1st.github.io/app-ads.txt - the root of the
 # developer website listed on the Play store entry, never a subdirectory. That
 # is what this repo is for. AdMob re-crawls on its own once the listing is live.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-9103029996873611, DIRECT, f08c47fec0942fa0
